@@ -28,4 +28,4 @@ demo = gr.Interface(
     description="Ask a question and get an answer from yout AI study assistant"
 
 )
-demo.launch(server_name="0.0.0.0",server_port=int(os.getenv("PORT",7860))
+demo.launch(server_name="0.0.0.0",server_port=int(os.getenv("PORT",7860)))
